@@ -401,6 +401,10 @@ main {
 .part9 .back {
   background-color: black;
   padding: 0.1rem 0rem;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 2rem;
 }
 .part9 .back .image {
   color: white;
@@ -415,5 +419,25 @@ main {
   font-family: monospace;
   text-transform: uppercase;
   font-size: 2rem;
-  margin: 1rem 2.5rem;
+  line-height: 1.2;
+  padding: 1rem 2rem;
+}
+.part9 .back .image button {
+  flex-direction: column;
+  margin-top: 2rem;
+  border: 1rem;
+  font-size: 1rem;
+  border-radius: 40px;
+  font-family: monospace;
+  text-transform: uppercase;
+  padding: 0.7rem 2rem;
+  gap: 12px;
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  border: none;
+  cursor: pointer;
+  transition: all 0.5 ease;
+}
+.part9 .back .image button:hover {
+  transform: scale(1.05);
 }/*# sourceMappingURL=fashion.css.map */

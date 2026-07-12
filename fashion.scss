@@ -187,7 +187,8 @@ main {
             font-weight: 100;
             margin-bottom: 3rem;
         }
-        .circle{
+
+        .circle {
             width: 40px;
             height: 40px;
             border: 2px solid black;
@@ -200,6 +201,7 @@ main {
             color: white;
         }
     }
+
     .img {
         margin-top: 2rem;
         display: flex;
@@ -210,11 +212,13 @@ main {
         }
     }
 }
-.part6{
+
+.part6 {
     display: flex;
     flex-direction: column;
-    .first{
-        h1{
+
+    .first {
+        h1 {
             font-family: monospace;
             font-size: 3rem;
             text-align: center;
@@ -222,30 +226,36 @@ main {
             margin-bottom: 3rem;
             font-weight: 100;
         }
-        .img{
-          display: flex;
-          flex-direction: column;
-          margin-bottom: 2rem;
-          img{
-            object-fit: contain;
-          }
-          
+
+        .img {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 2rem;
+
+            img {
+                object-fit: contain;
+            }
+
         }
     }
-    .secound{
+
+    .secound {
         padding: 0rem 2rem;
-        h2{
+
+        h2 {
             font-size: 3rem;
             font-family: monospace;
             text-transform: uppercase;
             margin-bottom: 1rem;
         }
-        p{
-            font-size:1rem;
+
+        p {
+            font-size: 1rem;
             font-family: monospace;
             text-transform: uppercase;
         }
-         .about {
+
+        .about {
             display: inline-flex;
             align-items: center;
             gap: 0.8rem;
@@ -258,7 +268,8 @@ main {
             margin-bottom: 3rem;
             margin-top: 2rem;
         }
-        .circle{
+
+        .circle {
             width: 40px;
             height: 40px;
             border: 2px solid black;
@@ -271,29 +282,35 @@ main {
             color: white;
         }
     }
-    .img{
-          display: flex;
-          flex-direction: column;
-          margin-bottom: 2rem;
-          img{
+
+    .img {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 2rem;
+
+        img {
             object-fit: contain;
-          }
-          
         }
-        .third{
-            padding: 0rem 2rem;
-        h2{
+
+    }
+
+    .third {
+        padding: 0rem 2rem;
+
+        h2 {
             font-size: 3rem;
             font-family: monospace;
             text-transform: uppercase;
             margin-bottom: 1rem;
         }
-        p{
-            font-size:1rem;
+
+        p {
+            font-size: 1rem;
             font-family: monospace;
             text-transform: uppercase;
         }
-         .about {
+
+        .about {
             display: inline-flex;
             align-items: center;
             gap: 0.8rem;
@@ -306,7 +323,8 @@ main {
             margin-bottom: 3rem;
             margin-top: 2rem;
         }
-        .circle{
+
+        .circle {
             width: 40px;
             height: 40px;
             border: 2px solid rgb(6, 2, 2);
@@ -318,11 +336,12 @@ main {
             background-color: rgb(0, 0, 0);
             color: white;
         }
-        }
+    }
 }
-.part7{
-    .first{
-        h1{
+
+.part7 {
+    .first {
+        h1 {
             font-size: 4rem;
             font-family: monospace;
             text-transform: uppercase;
@@ -330,19 +349,22 @@ main {
             margin-bottom: 3rem;
         }
     }
-    .client{
+
+    .client {
         display: flex;
         justify-content: space-between;
         margin-top: 1rem;
         margin-bottom: 1rem;
         padding: 0rem 0.5rem;
         align-items: center;
-        p{
+
+        p {
             font-size: 1.2rem;
             text-transform: uppercase;
             font-family: monospace;
         }
-        h2{
+
+        h2 {
             font-family: monospace;
             text-transform: uppercase;
             font-size: 2rem;
@@ -350,46 +372,55 @@ main {
         }
     }
 }
-.part8{
-    
-    .team{
+
+.part8 {
+
+    .team {
         font-family: monospace;
-        h1{
+
+        h1 {
             font-size: 4rem;
             text-transform: uppercase;
             font-weight: 100;
         }
-        p{
+
+        p {
             margin-bottom: 3rem;
             font-size: 1.3rem;
             line-height: 1;
             opacity: 0.5;
         }
     }
-    .first{
+
+    .first {
         font-family: monospace;
-        h2{
+
+        h2 {
             text-transform: uppercase;
             font-size: 1.7rem;
             font-weight: 100;
             margin-bottom: 1rem;
         }
-        img{
-           display: block;
-           object-fit: contain;
-           width: 100%;
-           height: 100%;
+
+        img {
+            display: block;
+            object-fit: contain;
+            width: 100%;
+            height: 100%;
         }
     }
-    .design{
+
+    .design {
         display: flex;
         justify-content: space-between;
-        p{
+
+        p {
             margin-top: 1rem;
             text-transform: uppercase;
             font-family: monospace;
         }
-        img{
+
+        img {
             object-fit: contain;
             width: 35%;
             height: 90%;
@@ -397,26 +428,28 @@ main {
             margin-top: 0.8rem;
         }
     }
-    .secound{
-        p{
-           font-family: monospace; 
-           font-size: 1rem;
-           margin: 1.7rem 0rem;
+
+    .secound {
+        p {
+            font-family: monospace;
+            font-size: 1rem;
+            margin: 1.7rem 0rem;
         }
     }
 }
-.part9{
- 
-    .first{
+
+.part9 {
+    .first {
         font-family: monospace;
-        font-size:  1.1rem;
+        font-size: 1.1rem;
         text-transform: uppercase;
         margin-top: 2.5rem;
         padding: 1rem;
         font-weight: 100;
     }
-    .heading{
-        h1{
+
+    .heading {
+        h1 {
             font-family: monospace;
             text-transform: uppercase;
             font-size: 2.5rem;
@@ -426,7 +459,8 @@ main {
 
         }
     }
-    .job{
+
+    .job {
         font-family: monospace;
         text-transform: uppercase;
         font-size: 1rem;
@@ -434,23 +468,52 @@ main {
         margin-top: 2rem;
         margin-bottom: 4rem;
     }
-    .back{
-        background-color:black;
+
+    .back {
+        background-color: black;
         padding: 0.1rem 0rem;
-        .image{
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 2rem;
+        .image {
             color: white;
-            h1{
+
+            h1 {
                 font-family: monospace;
                 text-transform: uppercase;
                 font-size: 3rem;
                 text-align: center;
             }
-            h2{
+
+            h2 {
                 font-family: monospace;
                 text-transform: uppercase;
                 font-size: 2rem;
-                margin: 1rem 2.5rem; 
+                line-height: 1.2;
+                padding: 1rem 2rem;
             }
+
+            button {
+                flex-direction: column;
+                margin-top: 2rem;
+                border: 1rem;
+                font-size: 1rem;
+                border-radius: 40px;
+                font-family: monospace;
+                text-transform: uppercase;
+                padding: 0.7rem 2rem;
+                gap: 12px;
+                background-color: rgb(255, 255, 255);
+                color: rgb(0, 0, 0);
+                border: none;
+                cursor: pointer;
+                transition: all 0.5 ease ;
+                &:hover{
+                    transform:scale(1.05)
+                }
+            }
+
         }
     }
 }
